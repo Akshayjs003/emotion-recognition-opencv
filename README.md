@@ -1,4 +1,4 @@
-# Facial emotion recognition with OpenCV and Keras
+﻿# Facial emotion recognition with OpenCV and Keras
 
 Detects faces in a live webcam feed and classifies each face into 5 emotions in real time.
 
@@ -6,9 +6,7 @@ Detects faces in a live webcam feed and classifies each face into 5 emotions in 
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5C3EE8?logo=opencv&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.15-FF6F00?logo=tensorflow&logoColor=white)
 
-<!-- Add a 5-10 second demo GIF here once recorded:
 ![Demo](docs/demo.gif)
--->
 
 ## Overview
 
